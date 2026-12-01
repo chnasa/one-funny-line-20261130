@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "My neighbour's dog barks at me every morning like I owe it rent, and after three years of eye contact, I blinked first and lost the flat.";
+  "My smart speaker answered a question nobody asked at 2 a.m., so now we take turns pretending the other one imagined it.";
 
 // The grader mounts its output dir at /output and names it in
 // MAKEFUN_OUTPUT_DIR (the harness's own pattern); default to /output outside it.
